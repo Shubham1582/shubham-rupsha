@@ -1,0 +1,591 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>শুভম ও রূপসা-র শুভ বিবাহ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap">
+<style>
+/* Layout: alternating full-width bands (sindoor red / off-white / blush) with a centred single column, alpona mandalas behind the red bands */
+:root{
+  --red:#9b1b20;        /* sindoor / alta red */
+  --red-deep:#6e0f14;
+  --ivory:#fbf6ec;      /* off-white paper */
+  --blush:#f4e6dc;
+  --gold:#d9a441;
+  --ink:#3a1416;
+  --muted:#7a5254;
+  --bn-display:"Tiro Bangla","Noto Serif Bengali",serif;
+  --bn:"Noto Serif Bengali","Tiro Bangla",serif;
+  --en:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --script:"Great Vibes","Cormorant Garamond",cursive;
+}
+*{box-sizing:border-box}
+html,body{background:var(--ivory);color:var(--ink)}
+body{font-family:var(--bn);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html.gated,html.gated body{overflow:hidden}
+.bn{font-family:var(--bn)} .en{font-family:var(--en)} .script{font-family:var(--script);font-weight:400}
+p{margin:0}
+.wrap{max-width:680px;margin:0 auto;padding-block:72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));text-align:center;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px}
+section,header,footer{position:relative;overflow:hidden}
+.s-red{background:var(--red);color:var(--ivory)}
+.s-ivory{background:var(--ivory)}
+.s-blush{background:var(--blush)}
+/* border band of repeating flowers */
+.band{position:absolute;left:0;right:0;top:0;height:14px;background:
+  radial-gradient(circle at 7px 7px,var(--gold) 2.4px,transparent 2.8px) 0 0/22px 14px,
+  linear-gradient(var(--red-deep),var(--red-deep));opacity:.95}
+.s-blush .band,.s-ivory .band{background:radial-gradient(circle at 7px 7px,var(--red) 2.4px,transparent 2.8px) 0 0/22px 14px}
+.band.bottom{top:auto;bottom:0}
+
+h2.h-bn{font-family:var(--bn-display);font-weight:400;font-size:clamp(28px,7vw,38px);line-height:1.3;margin:0;color:var(--red);text-wrap:balance}
+.s-red h2.h-bn{color:var(--ivory)}
+.h-en{font-family:var(--en);font-style:italic;font-size:18px;color:var(--muted);letter-spacing:.04em;margin-bottom:18px}
+.s-red .h-en{color:#f1d7c9}
+
+.divider{display:flex;align-items:center;gap:12px;width:min(320px,80%);margin:14px auto;color:var(--red)}
+.s-red .divider{color:var(--ivory)}
+.divider span{flex:1;height:1px;background:currentColor;opacity:.45}
+.divider svg{width:26px;height:26px}
+
+.btn{display:inline-flex;flex-direction:column;align-items:center;gap:0;padding:12px 26px;border-radius:999px;border:1.5px solid transparent;font:inherit;cursor:pointer;text-decoration:none;line-height:1.35;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(80,10,14,.22)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn .small{font-size:14px;letter-spacing:.06em;opacity:.85}
+.btn-ivory{background:var(--ivory);color:var(--red);border-color:var(--gold)}
+.btn-red{background:var(--red);color:var(--ivory);border-color:var(--red-deep)}
+.btn-outline{background:transparent;color:var(--red);border-color:var(--red)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+
+/* ===== Gate ===== */
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;perspective:1600px}
+.door{position:absolute;top:0;bottom:0;width:50.5%;background:
+  radial-gradient(circle at 50% 50%,rgba(255,255,255,.06),transparent 60%),
+  repeating-linear-gradient(45deg,rgba(0,0,0,.05) 0 2px,transparent 2px 14px),var(--red);
+  transition:transform 1.6s cubic-bezier(.7,0,.25,1)}
+.door::after{content:"";position:absolute;inset:16px;border:1.5px solid var(--gold);opacity:.7}
+.door-l{left:0;transform-origin:left center;box-shadow:inset -8px 0 18px rgba(0,0,0,.25)}
+.door-r{right:0;transform-origin:right center;box-shadow:inset 8px 0 18px rgba(0,0,0,.25)}
+.door-l::after{border-right:none} .door-r::after{border-left:none}
+.gate-content{position:relative;z-index:2;color:var(--ivory);text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;padding:24px max(16px,env(safe-area-inset-left,0px));transition:opacity .6s}
+.gate-flower{width:64px;height:64px;color:var(--ivory);animation:spin 18s linear infinite}
+.gate-kicker{font-family:var(--bn-display);font-size:22px;letter-spacing:.08em;color:#f6d9a0}
+.gate-title{font-size:44px;line-height:1.1}
+.gate-names{font-family:var(--bn-display);font-size:clamp(38px,11vw,56px);line-height:1.25}
+.gate-names .amp,.names .amp{color:var(--gold);font-size:.7em;margin:0 .3em}
+.gate-names-en{font-family:var(--en);font-size:20px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+#gate.open .door-l{transform:rotateY(-105deg)}
+#gate.open .door-r{transform:rotateY(105deg)}
+#gate.open .gate-content{opacity:0;pointer-events:none}
+#gate.gone{display:none}
+
+/* ===== Petals ===== */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.petal{position:absolute;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;opacity:.9;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),110vh,0) rotate(var(--r))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ===== Hero ===== */
+.hero .wrap{padding-block:64px 80px}
+.mandala{position:absolute;width:760px;height:760px;left:50%;top:44%;margin:-380px 0 0 -380px;color:var(--ivory);opacity:.09;animation:spin 140s linear infinite}
+.mantra{font-size:16px;color:#f6d9a0;letter-spacing:.03em}
+.mantra-en{font-family:var(--en);font-style:italic;font-size:16px;opacity:.85;margin-bottom:14px}
+.hero-title{font-family:var(--bn-display);font-weight:400;font-size:clamp(46px,14vw,72px);line-height:1.15;margin:0}
+.hero-sub{font-size:clamp(34px,9vw,46px);line-height:1;color:#f6d9a0;margin-bottom:22px}
+.arch{margin:10px 0 18px;width:min(74vw,320px);max-width:100%;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;padding:7px;background:linear-gradient(160deg,var(--gold),#f6e2b0 45%,var(--gold));box-shadow:0 18px 40px rgba(40,0,4,.45)}
+.arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 13px 13px}
+.names{font-family:var(--bn-display);font-size:clamp(40px,12vw,60px);line-height:1.2;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap}
+.names-en{font-family:var(--en);font-size:18px;letter-spacing:.24em;text-transform:uppercase}
+.events-mini{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:520px;margin-top:6px}
+.events-mini div{border:1px solid rgba(246,217,160,.55);border-radius:14px;padding:14px 10px;min-width:0}
+.events-mini .k{font-family:var(--bn-display);font-size:22px;color:#f6d9a0}
+.events-mini .d{font-size:16px}
+.events-mini .e{font-family:var(--en);font-size:15px;opacity:.85}
+@media (max-width:420px){.events-mini{grid-template-columns:1fr}}
+
+/* ===== Countdown ===== */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%;max-width:520px}
+.tile{background:#fff;border:1px solid #ead7c8;border-radius:16px;padding:16px 4px 12px;display:flex;flex-direction:column;align-items:center;box-shadow:0 6px 16px rgba(155,27,32,.07);min-width:0}
+.tile b{font-family:var(--bn-display);font-weight:400;font-size:clamp(30px,9vw,44px);color:var(--red);line-height:1.1;font-variant-numeric:tabular-nums}
+.tile span{font-size:15px}
+.tile em{font-family:var(--en);font-size:13px;color:var(--muted);font-style:normal;letter-spacing:.08em;text-transform:uppercase}
+.count-for{font-size:16px;color:var(--muted);margin-bottom:6px}
+.count-msg{font-family:var(--bn-display);font-size:24px;color:var(--red)}
+
+/* ===== Letters ===== */
+.letters{display:flex;flex-direction:column;gap:30px;width:100%}
+.paper{position:relative;background:var(--ivory);border:1px solid #e3c9b8;border-radius:6px;padding:44px clamp(20px,6vw,48px);text-align:left;box-shadow:0 14px 36px rgba(110,15,20,.12);outline:1px solid #e3c9b8;outline-offset:-10px}
+.paper .tag{display:inline-block;font-family:var(--bn-display);color:var(--ivory);background:var(--red);border-radius:999px;padding:2px 16px;font-size:17px;margin-bottom:14px}
+.paper .tag-wrap{text-align:center}
+.paper p{margin-bottom:12px}
+.paper strong{color:var(--red);font-weight:600}
+.corner{position:absolute;width:30px;height:30px;color:var(--red)}
+.c-tl{top:-12px;left:-12px}.c-tr{top:-12px;right:-12px}.c-bl{bottom:-12px;left:-12px}.c-br{bottom:-12px;right:-12px}
+.sign{text-align:right;margin-top:16px}
+.sign .lbl{font-size:15px;color:var(--muted)}
+.sign .who{font-family:var(--bn-display);font-size:19px;color:var(--red)}
+.en-block{text-align:center;font-family:var(--en);font-size:19px;line-height:1.55}
+.en-name{font-family:var(--script);font-size:46px;color:var(--red);line-height:1.15;margin:4px 0 0!important}
+.en-par{font-style:italic;color:var(--muted)}
+.en-sign{font-style:italic;margin-top:12px}
+
+/* ===== Families ===== */
+.families{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;width:100%}
+.family{background:#fff;border:1px solid #ead7c8;border-radius:18px;padding:26px 18px;min-width:0;height:100%}
+.role{display:inline-block;font-family:var(--bn-display);color:var(--ivory);background:var(--red);border-radius:999px;padding:0 16px;font-size:17px}
+.role-en{font-family:var(--en);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px!important}
+.family h3{font-family:var(--bn-display);font-weight:400;font-size:24px;color:var(--red);margin:10px 0 0}
+.who-en{font-family:var(--en);font-size:18px;margin-bottom:12px!important}
+.family dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;text-align:left}
+.family dt{color:var(--muted);font-size:15px}
+.family dd{margin:0;display:flex;flex-direction:column;line-height:1.4;min-width:0}
+.family dd .en{font-size:15px;color:var(--muted)}
+.portrait{margin:0 auto 16px;width:min(100%,210px);aspect-ratio:4/5;padding:5px;border-radius:120px 120px 14px 14px;background:linear-gradient(160deg,var(--gold),#f6e2b0 45%,var(--gold));box-shadow:0 10px 24px rgba(110,15,20,.18)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:115px 115px 10px 10px}
+.family{text-align:center}
+.family-flower{width:42px;height:42px;color:var(--red)}
+@media (max-width:620px){.families{grid-template-columns:1fr}.family-flower{justify-self:center}}
+
+/* ===== Venues ===== */
+.venues{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%}
+.venue{border:1px solid rgba(246,217,160,.6);border-radius:22px 22px 14px 14px;padding:28px 18px 24px;background:rgba(110,15,20,.35);display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.venue .ev{font-family:var(--bn-display);font-size:26px;color:#f6d9a0}
+.venue .ev-en{font-family:var(--en);font-size:14px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.venue .when{font-size:16px;margin-top:6px}
+.venue .when-en{font-family:var(--en);font-size:16px;opacity:.85}
+.venue .vname{font-family:var(--bn-display);font-size:24px;line-height:1.3;margin-top:10px}
+.venue .vname-en{font-family:var(--script);font-size:30px;line-height:1.1;color:#f6d9a0}
+.route{margin-top:12px;border-top:1px dashed rgba(246,217,160,.5);padding-top:12px;font-size:15px;line-height:1.6}
+.route h3{font-family:var(--bn-display);font-weight:400;font-size:17px;color:#f6d9a0;margin:0}
+.route .en{opacity:.85;font-size:16px}
+.venue .actions{margin-top:auto;padding-top:14px}
+@media (max-width:620px){.venues{grid-template-columns:1fr}}
+
+/* ===== Card ===== */
+.frame{margin:6px 0 0;width:min(100%,460px);padding:10px;background:linear-gradient(160deg,var(--gold),#f6e2b0 45%,var(--gold));border-radius:6px;box-shadow:0 18px 40px rgba(110,15,20,.25);transform:rotate(-1.2deg);transition:transform .4s}
+.frame:hover{transform:rotate(0)}
+.frame img{display:block;width:100%;height:auto;border-radius:2px}
+
+/* ===== Contact ===== */
+.phone{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+.phone a{font-family:var(--en);font-size:32px;font-weight:600;color:var(--red);text-decoration:none;letter-spacing:.04em;user-select:all;font-variant-numeric:tabular-nums}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%}
+.contact{background:#fff;border:1px solid #ead7c8;border-radius:18px;padding:22px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.contact .phone{flex-direction:column;gap:8px;margin-top:6px}
+.contact .phone a{font-size:28px}
+@media (max-width:520px){.contacts{grid-template-columns:1fr}}
+.copy{font:inherit;font-size:14px;border:1px solid var(--red);color:var(--red);background:transparent;border-radius:999px;padding:4px 14px;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* ===== Footer ===== */
+.foot .wrap{padding-block:80px}
+.foot-mandala{position:absolute;width:520px;height:520px;left:50%;top:50%;margin:-260px 0 0 -260px;color:var(--ivory);opacity:.08;animation:spin 160s linear infinite reverse}
+.foot-names{font-family:var(--bn-display);font-size:42px}
+.foot-en{font-family:var(--script);font-size:38px;color:#f6d9a0;line-height:1}
+.foot .en{font-family:var(--en);font-style:italic;opacity:.9}
+.foot-date{font-family:var(--en);letter-spacing:.2em;text-transform:uppercase;font-size:14px;margin-top:10px!important;opacity:.8}
+
+/* ===== Music toggle ===== */
+.music{position:fixed;z-index:45;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold);background:var(--red);color:var(--ivory);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 20px rgba(60,5,10,.35)}
+.music:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.music .bars{display:flex;align-items:flex-end;gap:3px;height:18px}
+.music .bars i{width:3px;background:currentColor;border-radius:2px;height:30%;animation:eq 1s ease-in-out infinite}
+.music .bars i:nth-child(2){animation-delay:.2s}.music .bars i:nth-child(3){animation-delay:.45s}.music .bars i:nth-child(4){animation-delay:.1s}
+.music[aria-pressed="false"] .bars i{animation:none;height:30%}
+.music[aria-pressed="false"]::after{content:"";position:absolute;width:30px;height:2px;background:var(--gold);transform:rotate(-45deg)}
+@keyframes eq{0%,100%{height:30%}50%{height:100%}}
+.gate-note{font-family:var(--en);font-style:italic;font-size:15px;opacity:.8;margin-top:10px}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id='flower' viewBox='-20 -20 40 40'><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(0)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(45)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(90)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(135)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(180)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(225)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(270)'/><ellipse cy='-10' rx='4.6' ry='9.4' fill='currentColor' transform='rotate(315)'/><circle r='5' fill='#d9a441'/><circle r='2.3' fill='#8a1218'/></symbol><symbol id='alpona' viewBox='-200 -200 400 400'><g fill='none' stroke='currentColor' stroke-width='1.3' stroke-linecap='round'><circle r='196'/><circle r='189' stroke-width='.6'/><circle cx='0.0' cy='-183.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='23.9' cy='-181.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='47.4' cy='-176.8' r='1.7' fill='currentColor' stroke='none'/><circle cx='70.0' cy='-169.1' r='1.7' fill='currentColor' stroke='none'/><circle cx='91.5' cy='-158.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='111.4' cy='-145.2' r='1.7' fill='currentColor' stroke='none'/><circle cx='129.4' cy='-129.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='145.2' cy='-111.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='158.5' cy='-91.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='169.1' cy='-70.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='176.8' cy='-47.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='181.4' cy='-23.9' r='1.7' fill='currentColor' stroke='none'/><circle cx='183.0' cy='-0.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='181.4' cy='23.9' r='1.7' fill='currentColor' stroke='none'/><circle cx='176.8' cy='47.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='169.1' cy='70.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='158.5' cy='91.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='145.2' cy='111.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='129.4' cy='129.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='111.4' cy='145.2' r='1.7' fill='currentColor' stroke='none'/><circle cx='91.5' cy='158.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='70.0' cy='169.1' r='1.7' fill='currentColor' stroke='none'/><circle cx='47.4' cy='176.8' r='1.7' fill='currentColor' stroke='none'/><circle cx='23.9' cy='181.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='0.0' cy='183.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='-23.9' cy='181.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-47.4' cy='176.8' r='1.7' fill='currentColor' stroke='none'/><circle cx='-70.0' cy='169.1' r='1.7' fill='currentColor' stroke='none'/><circle cx='-91.5' cy='158.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='-111.4' cy='145.2' r='1.7' fill='currentColor' stroke='none'/><circle cx='-129.4' cy='129.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-145.2' cy='111.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-158.5' cy='91.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='-169.1' cy='70.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='-176.8' cy='47.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-181.4' cy='23.9' r='1.7' fill='currentColor' stroke='none'/><circle cx='-183.0' cy='0.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='-181.4' cy='-23.9' r='1.7' fill='currentColor' stroke='none'/><circle cx='-176.8' cy='-47.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-169.1' cy='-70.0' r='1.7' fill='currentColor' stroke='none'/><circle cx='-158.5' cy='-91.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='-145.2' cy='-111.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-129.4' cy='-129.4' r='1.7' fill='currentColor' stroke='none'/><circle cx='-111.4' cy='-145.2' r='1.7' fill='currentColor' stroke='none'/><circle cx='-91.5' cy='-158.5' r='1.7' fill='currentColor' stroke='none'/><circle cx='-70.0' cy='-169.1' r='1.7' fill='currentColor' stroke='none'/><circle cx='-47.4' cy='-176.8' r='1.7' fill='currentColor' stroke='none'/><circle cx='-23.9' cy='-181.4' r='1.7' fill='currentColor' stroke='none'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(0)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(15)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(30)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(45)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(60)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(75)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(90)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(105)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(120)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(135)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(150)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(165)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(180)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(195)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(210)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(225)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(240)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(255)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(270)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(285)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(300)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(315)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(330)'/><path d='M0 -128C15 -146 15 -166 0 -178C-15 -166 -15 -146 0 -128Z' transform='rotate(345)'/><circle r='122'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(15)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(15)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(45)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(45)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(75)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(75)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(105)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(105)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(135)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(135)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(165)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(165)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(195)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(195)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(225)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(225)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(255)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(255)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(285)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(285)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(315)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(315)'/><path d='M0 -76C22 -92 24 -112 0 -120C-24 -112 -22 -92 0 -76Z' transform='rotate(345)'/><circle cy='-98' r='3' fill='currentColor' stroke='none' transform='rotate(345)'/><circle r='70'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(0)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(45)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(90)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(135)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(180)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(225)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(270)'/><path d='M0 -22C14 -34 14 -50 0 -60C-14 -50 -14 -34 0 -22Z' transform='rotate(315)'/><circle r='14'/><circle r='4' fill='currentColor'/></g></symbol></defs></svg>
+
+<div id="gate" role="dialog" aria-modal="true" aria-label="Open the invitation">
+  <div class="door door-l"></div>
+  <div class="door door-r"></div>
+  <div class="gate-content">
+    <svg class="gate-flower" aria-hidden="true"><use href="#flower"/></svg>
+    <p class="gate-kicker">শুভ বিবাহ</p>
+    <p class="gate-title script">Wedding Invitation</p>
+    <p class="gate-names">শুভম <span class="amp">ও</span> রূপসা</p>
+    <p class="gate-names-en">Shubham &amp; Rupsha</p>
+    <button id="openBtn" class="btn btn-ivory" type="button">
+      <span class="bn">আমন্ত্রণ খুলুন</span>
+      <span class="en small">Open invitation</span>
+    </button>
+    <p class="gate-note">গানের জন্য সাউন্ড চালু রাখুন · Sound on for the music</p>
+  </div>
+</div>
+<div id="petals" aria-hidden="true"></div>
+<audio id="bgm" src="audio/music.mp3" loop preload="auto"></audio>
+<button id="musicBtn" class="music" type="button" aria-label="Pause music" aria-pressed="true" hidden><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+
+<main>
+<header class="hero s-red">
+  <div class="band" aria-hidden="true"></div>
+  <svg class="mandala" aria-hidden="true"><use href="#alpona"/></svg>
+  <div class="wrap">
+    <p class="mantra">।। যদিদং হৃদয়ং মম ।। তদিদং হৃদয়ং তব ।।</p>
+    <p class="mantra-en">May my heart be yours, and yours be mine</p>
+    <h1 class="hero-title">শুভ বিবাহ</h1>
+    <p class="hero-sub script">Wedding Invitation</p>
+    <figure class="arch">
+      <img src="images/couple.jpg" width="900" height="1199" alt="Rupsha in a white floral salwar suit and Shubham in a striped shirt, standing together at a temple courtyard">
+    </figure>
+    <p class="names"><span>শুভম</span><span class="amp">ও</span><span>রূপসা</span></p>
+    <p class="names-en">Shubham &amp; Rupsha</p>
+    <div class="divider"><span></span><svg aria-hidden="true"><use href="#flower"/></svg><span></span></div>
+    <div class="events-mini">
+      <div><p class="k">শুভ বিবাহ</p><p class="d">মঙ্গলবার, ১১ই মাঘ ১৪৩৩<br>ইং ২৬শে জানুয়ারি ২০২৭, সন্ধ্যা ৭টা</p><p class="e">Tuesday, 26 January 2027 · 7 pm</p></div>
+      <div><p class="k">বৌভাত ও প্রীতিভোজ</p><p class="d">বৃহস্পতিবার, ১৩ই মাঘ ১৪৩৩<br>ইং ২৮শে জানুয়ারি ২০২৭, রাত ৮টা</p><p class="e">Thursday, 28 January 2027 · 8 pm</p></div>
+    </div>
+  </div>
+  <div class="band bottom" aria-hidden="true"></div>
+</header>
+
+<section class="s-ivory" id="countdown" aria-labelledby="cd-h">
+  <div class="wrap">
+    <h2 id="cd-h" class="h-bn">শুভ দিনের অপেক্ষায়</h2>
+    <p class="h-en">Counting down to the big day</p>
+    <p class="count-for" id="countFor">শুভ বিবাহ পর্যন্ত · until the wedding</p>
+    <div class="count" id="count" role="timer" aria-live="off">
+      <div class="tile"><b data-u="d">০</b><span>দিন</span><em>Days</em></div>
+      <div class="tile"><b data-u="h">০</b><span>ঘণ্টা</span><em>Hours</em></div>
+      <div class="tile"><b data-u="m">০</b><span>মিনিট</span><em>Minutes</em></div>
+      <div class="tile"><b data-u="s">০</b><span>সেকেন্ড</span><em>Seconds</em></div>
+    </div>
+    <p class="count-msg" id="countMsg" hidden></p>
+    <div class="actions">
+      <a class="btn btn-red" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Shubham%20%26%20Rupsha%20%E2%80%94%20Wedding&amp;dates=20270126T133000Z/20270126T173000Z&amp;location=Patrapool%20Somobay%20Utsab%20Bhaban&amp;details=Wedding%20of%20Shubham%20and%20Rupsha">
+        <span>বিবাহ ক্যালেন্ডারে রাখুন</span><span class="en small">Add wedding to calendar</span>
+      </a>
+      <a class="btn btn-outline" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Shubham%20%26%20Rupsha%20%E2%80%94%20Reception%20(Boubhat)&amp;dates=20270128T143000Z/20270128T183000Z&amp;location=Tiwari%20Bhaban%2C%20Fuleswar&amp;details=Boubhat%20and%20reception%20of%20Shubham%20and%20Rupsha">
+        <span>বৌভাত ক্যালেন্ডারে রাখুন</span><span class="en small">Add reception to calendar</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="s-blush" id="invitation" aria-labelledby="inv-h">
+  <div class="band" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="inv-h" class="h-bn">আমন্ত্রণপত্র</h2>
+    <p class="h-en">Our invitation</p>
+    <div class="letters">
+
+      <article class="paper">
+        <svg class="corner c-tl" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner c-tr" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner c-bl" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner c-br" aria-hidden="true"><use href="#flower"/></svg>
+        <div class="tag-wrap"><span class="tag">শুভ বিবাহ · কন্যাপক্ষ</span></div>
+        <p>সবিনয় নিবেদন,<br>মহাশয় / মহাশয়া,</p>
+        <p>আগামী ১১ই মাঘ, ১৪৩৩ (ইং ২৬শে জানুয়ারি, ২০২৭) মঙ্গলবার আমাদের কন্যা কল্যাণীয়া <strong>রূপসা</strong>-র সহিত স্বর্গীয় তপন কুমার বাগ ও শ্রীমতী বাসন্তী বাগ-এর পুত্র কল্যাণীয় <strong>শুভম</strong>-এর শুভ বিবাহ সুসম্পন্ন হইবে।</p>
+        <p>এতদুপলক্ষে ঐ দিন সন্ধ্যা ৭টায় “পাত্রপোল সমবায় উৎসব ভবন”-এ আয়োজিত শুভ অনুষ্ঠানে আপনি/আপনারা সবান্ধবে উপস্থিত থাকিয়া নবদম্পতিকে আশীর্বাদ করিয়া বাধিত করিবেন।</p>
+        <div class="sign"><p class="lbl">বিনীত নিবেদক</p><p class="who">শ্রী প্রসাদ জেলে ও শ্রীমতী ঝর্ণা জেলে</p></div>
+        <div class="divider"><span></span><svg aria-hidden="true"><use href="#flower"/></svg><span></span></div>
+        <div class="en-block" lang="en">
+          <p>Mr. Prasad Jele &amp; Mrs. Jharna Jele request the pleasure of your company at the wedding of their daughter</p>
+          <p class="en-name">Rupsha</p>
+          <p>with</p>
+          <p class="en-name">Shubham</p>
+          <p class="en-par">Son of Late Tapan Kumar Bag &amp; Mrs. Basanti Bag</p>
+          <p>on <strong>Tuesday, 26th January 2027, at 7 pm</strong><br>at Patrapool Somobay Utsab Bhaban.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <svg class="corner c-tl" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner c-tr" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner c-bl" aria-hidden="true"><use href="#flower"/></svg>
+        <svg class="corner c-br" aria-hidden="true"><use href="#flower"/></svg>
+        <div class="tag-wrap"><span class="tag">বৌভাত ও প্রীতিভোজ · বরপক্ষ</span></div>
+        <p>সবিনয় নিবেদন,<br>মহাশয় / মহাশয়া,</p>
+        <p>আগামী ১১ই মাঘ, ১৪৩৩ (ইং ২৬শে জানুয়ারি, ২০২৭) মঙ্গলবার আমার পুত্র কল্যাণীয় <strong>শুভম</strong>-এর সহিত শ্রী প্রসাদ জেলে ও শ্রীমতী ঝর্ণা জেলে-র কন্যা কল্যাণীয়া <strong>রূপসা</strong>-র শুভ বিবাহ সুসম্পন্ন হইবে।</p>
+        <p>এতদুপলক্ষে আগামী ১৩ই মাঘ, ১৪৩৩ (ইং ২৮শে জানুয়ারি, ২০২৭) বৃহস্পতিবার রাত ৮টায় “তিওয়ারী ভবন”-এ আয়োজিত বধূবরণ অনুষ্ঠানে আপনি/আপনারা উপস্থিত থাকিয়া এবং প্রীতিভোজে যোগদান পূর্বক নবদম্পতিকে আশীর্বাদ করিয়া বাধিত করিবেন।</p>
+        <div class="sign"><p class="lbl">স্বর্গীয় তপন কুমার বাগ-এর আশীর্বাদধন্য<br>বিনীতা নিবেদিকা</p><p class="who">শ্রীমতী বাসন্তী বাগ</p></div>
+        <div class="divider"><span></span><svg aria-hidden="true"><use href="#flower"/></svg><span></span></div>
+        <div class="en-block" lang="en">
+          <p>With the blessings of Late Tapan Kumar Bag, Mrs. Basanti Bag warmly invites you to the <strong>Boubhat &amp; Wedding Reception</strong> of her son</p>
+          <p class="en-name">Shubham</p>
+          <p>with</p>
+          <p class="en-name">Rupsha</p>
+          <p class="en-par">Daughter of Mr. Prasad Jele &amp; Mrs. Jharna Jele</p>
+          <p>on <strong>Thursday, 28th January 2027, at 8 pm</strong><br>at Tiwari Bhaban, Fuleswar.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="s-ivory" id="families" aria-labelledby="fam-h">
+  <div class="wrap">
+    <h2 id="fam-h" class="h-bn">পরিচিতি</h2>
+    <p class="h-en">The families</p>
+    <div class="families">
+      <article class="family">
+        <figure class="portrait"><img src="images/groom.jpg" width="480" height="600" loading="lazy" alt="Shubham in a black shirt, glasses on, looking to the side"></figure>
+        <p class="role">পাত্র</p>
+        <p class="role-en">The groom</p>
+        <h3>কল্যাণীয় শুভম বাগ</h3>
+        <p class="who-en">Shubham Bag</p>
+        <dl>
+          <dt>পিতা</dt><dd><span>স্বর্গীয় তপন কুমার বাগ</span><span class="en">Late Tapan Kumar Bag</span></dd>
+          <dt>মাতা</dt><dd><span>শ্রীমতী বাসন্তী বাগ</span><span class="en">Mrs. Basanti Bag</span></dd>
+        </dl>
+      </article>
+      <svg class="family-flower" aria-hidden="true"><use href="#flower"/></svg>
+      <article class="family">
+        <figure class="portrait"><img src="images/bride.jpg" width="480" height="600" loading="lazy" alt="Rupsha in a blue Banarasi saree with a gold choker and pink roses in her hair"></figure>
+        <p class="role">পাত্রী</p>
+        <p class="role-en">The bride</p>
+        <h3>কল্যাণীয়া রূপসা জেলে</h3>
+        <p class="who-en">Rupsha Jele</p>
+        <dl>
+          <dt>পিতা</dt><dd><span>শ্রী প্রসাদ জেলে</span><span class="en">Mr. Prasad Jele</span></dd>
+          <dt>মাতা</dt><dd><span>শ্রীমতী ঝর্ণা জেলে</span><span class="en">Mrs. Jharna Jele</span></dd>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-red" id="venue" aria-labelledby="ven-h">
+  <div class="band" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="ven-h" class="h-bn">অনুষ্ঠানের স্থান</h2>
+    <p class="h-en">Venues</p>
+    <div class="venues">
+      <article class="venue">
+        <p class="ev">শুভ বিবাহ</p>
+        <p class="ev-en">The Wedding</p>
+        <p class="when">মঙ্গলবার, ১১ই মাঘ ১৪৩৩<br>(ইং ২৬শে জানুয়ারি ২০২৭), সন্ধ্যা ৭টা</p>
+        <p class="when-en">Tuesday, 26 January 2027 · 7 pm</p>
+        <p class="vname">পাত্রপোল সমবায় উৎসব ভবন</p>
+        <p class="vname-en">Patrapool Somobay Utsab Bhaban</p>
+        <div class="route">
+          <h3>পথনির্দেশ</h3>
+          <p>পাত্রপোল ব্রিজ থেকে মাত্র ১ মিনিট হাঁটা পথ।</p>
+          <p class="en">Just a 1-minute walk from Patrapool bridge.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ivory" target="_blank" rel="noopener" href="https://maps.app.goo.gl/RMfnnYS3uFZVyXtB8?g_st=ic">
+            <span>মানচিত্রে দেখুন</span><span class="en small">Open map</span>
+          </a>
+        </div>
+      </article>
+      <article class="venue">
+        <p class="ev">বৌভাত ও প্রীতিভোজ</p>
+        <p class="ev-en">Boubhat &amp; Reception</p>
+        <p class="when">বৃহস্পতিবার, ১৩ই মাঘ ১৪৩৩<br>(ইং ২৮শে জানুয়ারি ২০২৭), রাত ৮টা</p>
+        <p class="when-en">Thursday, 28 January 2027 · 8 pm</p>
+        <p class="vname">তিওয়ারী ভবন</p>
+        <p class="vname-en">Tiwari Bhaban</p>
+        <div class="route">
+          <h3>পথনির্দেশ</h3>
+          <p>ফুলেশ্বর স্টেশনের টিকিট কাউন্টার থেকে মাত্র ৫ মিনিট হাঁটা পথ।</p>
+          <p class="en">A 5-minute walk from the Fuleswar station ticket counter.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ivory" target="_blank" rel="noopener" href="https://maps.app.goo.gl/cYNQGzhafe847v4x5?g_st=ic">
+            <span>মানচিত্রে দেখুন</span><span class="en small">Open map</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+  <div class="band bottom" aria-hidden="true"></div>
+</section>
+
+<section class="s-blush" id="card" aria-labelledby="card-h">
+  <div class="wrap">
+    <h2 id="card-h" class="h-bn">আমাদের আমন্ত্রণপত্র</h2>
+    <p class="h-en">Our wedding card</p>
+    <figure class="frame">
+      <img src="images/card.jpg" width="900" height="900" loading="lazy" alt="The cover of our printed wedding card: a red hand-painted card with a bride and groom in Bengali folk-art style, white alpona borders and the words শুভ বিবাহ in yellow">
+    </figure>
+  </div>
+</section>
+
+<section class="s-ivory" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <h2 id="ct-h" class="h-bn">যোগাযোগ</h2>
+    <p class="h-en">Contact</p>
+    <div class="contacts">
+      <div class="contact">
+        <p class="role">বরপক্ষ</p>
+        <p class="role-en">Groom's side</p>
+        <div class="phone">
+          <a href="tel:+917980261582" id="phoneGroom">79802 61582</a>
+          <button class="copy" id="copyGroom" type="button" data-num="7980261582" data-target="phoneGroom">নম্বর কপি করুন · Copy</button>
+        </div>
+      </div>
+      <div class="contact">
+        <p class="role">কন্যাপক্ষ</p>
+        <p class="role-en">Bride's side</p>
+        <div class="phone">
+          <a href="tel:+918670304472" id="phoneBride">86703 04472</a>
+          <button class="copy" id="copyBride" type="button" data-num="8670304472" data-target="phoneBride">নম্বর কপি করুন · Copy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="s-red foot">
+  <div class="band" aria-hidden="true"></div>
+  <svg class="foot-mandala" aria-hidden="true"><use href="#alpona"/></svg>
+  <div class="wrap">
+    <p class="foot-names">শুভম ও রূপসা</p>
+    <p class="foot-en">Shubham &amp; Rupsha</p>
+    <p>আপনাদের আশীর্বাদ ও উপস্থিতি আমাদের এই দিনটিকে পূর্ণ করবে।</p>
+    <p class="en">Your blessings and presence will make our day complete.</p>
+    <p class="foot-date">26 &amp; 28 January 2027</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, gate=document.getElementById('gate');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.classList.add('gated');
+
+  // Petals
+  var box=document.getElementById('petals');
+  var colors=['#b3141c','#d2232a','#fbf6ec','#f3c6b8','#d9a441'];
+  function petal(){
+    var p=document.createElement('span'); p.className='petal';
+    var size=8+Math.random()*10;
+    p.style.left=(Math.random()*100)+'vw';
+    p.style.width=size+'px'; p.style.height=(size*1.3)+'px';
+    p.style.background=colors[Math.floor(Math.random()*colors.length)];
+    p.style.setProperty('--dx',(Math.random()*160-80)+'px');
+    p.style.setProperty('--r',(Math.random()*720-360)+'deg');
+    var dur=6+Math.random()*6; p.style.animationDuration=dur+'s';
+    p.style.animationDelay=(Math.random()*.8)+'s';
+    box.appendChild(p); setTimeout(function(){p.remove()},(dur+1)*1000);
+  }
+  function burst(n){for(var i=0;i<n;i++)petal()}
+
+  document.getElementById('openBtn').addEventListener('click',function(){
+    gate.classList.add('open'); root.classList.remove('gated');
+    startMusic();
+    if(!reduce){burst(45); setInterval(function(){if(!document.hidden)petal()},900);}
+    setTimeout(function(){gate.classList.add('gone')},reduce?0:1700);
+  });
+
+  // Background music: an original shehnai-style tune in Raag Bhupali over a tanpura-like drone, synthesised live
+  var ctx=null, master=null, playing=false, timer=null, nextT=0, idx=0;
+  var mBtn=document.getElementById('musicBtn');
+  var SA=349.23, BEAT=0.42;
+  // [semitones from Sa (null = rest), beats]
+  var tune=[[4,2],[2,1],[0,1],[-3,2],[0,2],[2,1],[4,3],[null,1],
+    [7,2],[4,1],[2,1],[4,2],[2,1],[0,1],[-3,1],[0,3],[null,1],
+    [4,1],[7,1],[9,2],[12,3],[9,1],[7,1],[4,1],[2,2],[4,1],[7,1],[4,2],[2,1],[0,4],[null,2],
+    [12,2],[14,1],[12,1],[9,2],[7,2],[9,1],[7,1],[4,2],[7,4],[null,1],
+    [4,1],[2,1],[0,2],[-3,1],[-5,1],[-3,2],[0,6],[null,3]];
+  function hz(s){return SA*Math.pow(2,s/12)}
+  function reed(freq,t,dur){
+    var g=ctx.createGain(), bp=ctx.createBiquadFilter(), lp=ctx.createBiquadFilter();
+    bp.type='bandpass'; bp.frequency.value=1400; bp.Q.value=0.8;
+    lp.type='lowpass'; lp.frequency.value=3200;
+    var lfo=ctx.createOscillator(), lg=ctx.createGain(); lfo.frequency.value=5.2; lg.gain.value=14; lfo.connect(lg);
+    [0,7].forEach(function(det){
+      var o=ctx.createOscillator(); o.type='sawtooth'; o.detune.value=det;
+      o.frequency.setValueAtTime(freq*0.985,t); o.frequency.exponentialRampToValueAtTime(freq,t+0.09);
+      lg.connect(o.detune); o.connect(bp); o.start(t); o.stop(t+dur+0.4);
+    });
+    bp.connect(lp); lp.connect(g); g.connect(master);
+    g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(0.16,t+0.07);
+    g.gain.setTargetAtTime(0.11,t+0.1,0.3); g.gain.setTargetAtTime(0.0001,t+dur-0.05,0.09);
+    lfo.start(t); lfo.stop(t+dur+0.4);
+  }
+  function drone(){
+    [[SA/2,0.05],[hz(7)/2,0.035],[SA/4,0.045]].forEach(function(p){
+      var o=ctx.createOscillator(), f=ctx.createBiquadFilter(), g=ctx.createGain(), sw=ctx.createOscillator(), sg=ctx.createGain();
+      o.type='sawtooth'; o.frequency.value=p[0]; f.type='lowpass'; f.frequency.value=700;
+      g.gain.value=p[1]; sw.frequency.value=0.12+Math.random()*0.1; sg.gain.value=p[1]*0.5; sw.connect(sg); sg.connect(g.gain);
+      o.connect(f); f.connect(g); g.connect(master); o.start(); sw.start();
+    });
+  }
+  function schedule(){
+    while(nextT<ctx.currentTime+0.6){
+      var n=tune[idx], d=n[1]*BEAT;
+      if(n[0]!==null) reed(hz(n[0]),nextT,d);
+      nextT+=d; idx=(idx+1)%tune.length;
+    }
+  }
+  var bgm=document.getElementById('bgm'), useFile=true;
+  function startMusic(){
+    mBtn.hidden=false; playing=true;
+    bgm.volume=0;
+    var pr=bgm.play();
+    var fade=function(){var v=0;var iv=setInterval(function(){v=Math.min(1,v+0.05);bgm.volume=v;if(v>=1)clearInterval(iv)},120)};
+    if(pr&&pr.then){pr.then(fade,function(){useFile=false;startSynth()})}else{fade()}
+  }
+  function startSynth(){
+    var AC=window.AudioContext||window.webkitAudioContext; if(!AC) return;
+    try{
+      ctx=new AC(); master=ctx.createGain(); master.gain.value=0;
+      var comp=ctx.createDynamicsCompressor(); master.connect(comp); comp.connect(ctx.destination);
+      master.gain.linearRampToValueAtTime(0.8,ctx.currentTime+2.5);
+      drone(); nextT=ctx.currentTime+0.8; timer=setInterval(schedule,120); playing=true; mBtn.hidden=false;
+    }catch(e){}
+  }
+  function setPlaying(on){
+    playing=on;
+    if(useFile){ if(on){var q=bgm.play(); if(q&&q.catch)q.catch(function(){})} else bgm.pause(); }
+    else if(ctx){ (on?ctx.resume():ctx.suspend()).catch(function(){}); }
+    mBtn.setAttribute('aria-pressed',on?'true':'false'); mBtn.setAttribute('aria-label',on?'Pause music':'Play music');
+  }
+  mBtn.addEventListener('click',function(){setPlaying(!playing)});
+  document.addEventListener('visibilitychange',function(){
+    if(!playing)return;
+    if(useFile){ if(document.hidden) bgm.pause(); else {var q=bgm.play(); if(q&&q.catch)q.catch(function(){})} }
+    else if(ctx){ document.hidden?ctx.suspend():ctx.resume(); }
+  });
+
+  // Countdown (IST)
+  var bnDigits='০১২৩৪৫৬৭৮৯';
+  function bn(n){return String(n).replace(/\d/g,function(d){return bnDigits[d]})}
+  var targets=[
+    {t:Date.parse('2027-01-26T19:00:00+05:30'),label:'শুভ বিবাহ পর্যন্ত · until the wedding'},
+    {t:Date.parse('2027-01-28T20:00:00+05:30'),label:'বৌভাত ও প্রীতিভোজ পর্যন্ত · until the reception'}
+  ];
+  var els={}; document.querySelectorAll('#count b').forEach(function(b){els[b.dataset.u]=b});
+  var forEl=document.getElementById('countFor'), msg=document.getElementById('countMsg'), cnt=document.getElementById('count');
+  function tick(){
+    var now=Date.now(), tg=null;
+    for(var i=0;i<targets.length;i++){if(targets[i].t>now){tg=targets[i];break}}
+    if(!tg){
+      cnt.hidden=true; forEl.hidden=true; msg.hidden=false;
+      msg.textContent= now < Date.parse('2027-01-29T00:00:00+05:30') ? 'আজ আমাদের শুভ দিন! · Today is the day!' : 'আপনাদের আশীর্বাদে আমরা নতুন পথে · Thank you for your blessings';
+      return;
+    }
+    forEl.textContent=tg.label;
+    var s=Math.floor((tg.t-now)/1000);
+    els.d.textContent=bn(Math.floor(s/86400));
+    els.h.textContent=bn(Math.floor(s%86400/3600));
+    els.m.textContent=bn(Math.floor(s%3600/60));
+    els.s.textContent=bn(s%60);
+  }
+  tick(); setInterval(tick,1000);
+
+  // Copy phone
+  document.querySelectorAll('.copy').forEach(function(cb){
+    cb.addEventListener('click',function(){
+      var num=cb.dataset.num;
+      function reset(){setTimeout(function(){cb.textContent='নম্বর কপি করুন · Copy'},2000)}
+      function done(){cb.textContent='কপি হয়েছে · Copied'; reset()}
+      function fallback(){var r=document.createRange(); r.selectNodeContents(document.getElementById(cb.dataset.target)); var s=getSelection(); s.removeAllRanges(); s.addRange(r); cb.textContent='নম্বর নির্বাচিত · Selected'; reset()}
+      try{navigator.clipboard.writeText(num).then(done,fallback)}catch(e){fallback()}
+    });
+  });
+})();
+</script>
+
+</body></html>
